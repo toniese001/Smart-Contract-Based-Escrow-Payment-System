@@ -154,7 +154,6 @@
     (ok escrow-id)
   )
 )
-
 ;; Fund escrow (client deposits funds)
 (define-public (fund-escrow (escrow-id uint))
   (let (
