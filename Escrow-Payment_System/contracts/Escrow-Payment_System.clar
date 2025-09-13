@@ -115,7 +115,6 @@
 (define-read-only (get-user-escrow-count (user principal))
   (default-to u0 (get count (map-get? user-escrow-count { user: user })))
 )
-
 ;; Create new escrow
 (define-public (create-escrow (provider principal) (amount uint) (description (string-utf8 256)) (deadline uint))
   (let (
