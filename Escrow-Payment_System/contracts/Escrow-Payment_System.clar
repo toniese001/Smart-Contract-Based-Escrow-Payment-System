@@ -200,7 +200,6 @@
     (ok true)
   )
 )
-
 ;; Release funds to provider (client approves work)
 (define-public (release-funds (escrow-id uint))
   (let (
