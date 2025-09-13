@@ -181,7 +181,6 @@
     (ok true)
   )
 )
-
 ;; Mark work as completed (provider calls this)
 (define-public (mark-completed (escrow-id uint))
   (let (
