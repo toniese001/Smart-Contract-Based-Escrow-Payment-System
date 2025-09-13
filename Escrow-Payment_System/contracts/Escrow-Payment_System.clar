@@ -256,7 +256,6 @@
     (ok true)
   )
 )
-
 ;; Resolve dispute (arbitrator only)
 (define-public (resolve-dispute (escrow-id uint) (award-to-provider bool))
   (let (
