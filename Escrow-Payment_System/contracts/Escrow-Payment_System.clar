@@ -230,7 +230,6 @@
     (ok true)
   )
 )
-
 ;; Raise dispute
 (define-public (raise-dispute (escrow-id uint) (arbitrator principal))
   (let (
